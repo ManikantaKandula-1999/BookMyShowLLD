@@ -7,7 +7,7 @@ import jakarta.persistence.ManyToOne;
 import lombok.Getter;
 import lombok.Setter;
 
-@Entity(name = "showSeat")
+@Entity(name = "ShowSeat")
 @Getter
 @Setter
 public class ShowSeat extends BaseClass{
